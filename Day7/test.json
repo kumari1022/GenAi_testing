@@ -1,0 +1,23 @@
+[
+    {
+        "id": "TC_001",
+        "title": "verify login success",
+        "preconditions": "Chrome Browser",
+        "Steps": "Open-click-insert-check",
+        "expected": "Login Success"
+    },
+    {
+        "id": "TC_001",
+        "title": "verify login success",
+        "preconditions": "Chrome Browser",
+        "Steps": "Open-click-insert-check",
+        "expected": "Login Success"
+    },
+    {
+        "id": "TC_002",
+        "title": "verify login failure",
+        "preconditions": "Chrome Browser",
+        "Steps": "Open-click-insert-invalid-check",
+        "expected": "Error Message Shown"
+    }
+]
