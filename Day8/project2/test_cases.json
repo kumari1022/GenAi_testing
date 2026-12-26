@@ -1,0 +1,202 @@
+[
+  {
+    "test_case_id": "T001",
+    "scenario": "Update product name with valid characters",
+    "title": "Update product name success",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Clear existing name, Enter new valid name, Click Update",
+    "test_data": "Wireless Headphones Pro",
+    "expected_result": "Product name updated successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T002",
+    "scenario": "Update product description within limit",
+    "title": "Update product description success",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Edit description to under 1000 words, Click Update",
+    "test_data": "Premium noise cancelling headphones with 20h battery life.",
+    "expected_result": "Description updated successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T003",
+    "scenario": "Update price with valid numeric value",
+    "title": "Update price success",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter new decimal value in price field, Click Update",
+    "test_data": "2999.00",
+    "expected_result": "Price updated successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T004",
+    "scenario": "Update stock quantity",
+    "title": "Update stock success",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter new integer value in stock field, Click Update",
+    "test_data": "500",
+    "expected_result": "Stock count updated successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T005",
+    "scenario": "Update category for the product",
+    "title": "Update category success",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Select new category from dropdown, Click Update",
+    "test_data": "Electronics > Audio",
+    "expected_result": "Category updated successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T006",
+    "scenario": "No changes made to product details",
+    "title": "Update with no modifications",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Click Update without changing any fields",
+    "test_data": "None",
+    "expected_result": "System shows 'No changes detected' or saves existing state successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T007",
+    "scenario": "Add multiple additional features",
+    "title": "Update additional features success",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Append new features to existing list, Click Update",
+    "test_data": "Bluetooth 5.0, Water resistant",
+    "expected_result": "Features list updated successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T008",
+    "scenario": "Update product name with empty string",
+    "title": "Negative - Empty name",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Clear name field, Click Update",
+    "test_data": "",
+    "expected_result": "Validation error: Product name is mandatory",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T009",
+    "scenario": "Update price with negative value",
+    "title": "Negative - Negative price",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter -500 in price, Click Update",
+    "test_data": "-500",
+    "expected_result": "Validation error: Price cannot be negative",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T010",
+    "scenario": "Update price with alphabetic characters",
+    "title": "Negative - Invalid price format",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter 'Free' in price field, Click Update",
+    "test_data": "Free",
+    "expected_result": "Validation error: Enter a valid numeric price",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T011",
+    "scenario": "Update stock with decimal value",
+    "title": "Negative - Invalid stock type",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter 10.5 in stock field, Click Update",
+    "test_data": "10.5",
+    "expected_result": "Validation error: Stock must be a whole number",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T012",
+    "scenario": "Update description beyond limit",
+    "title": "Negative - Exceeding word limit",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter 1500 words, Click Update",
+    "test_data": "Lorem ipsum... [1500 words]",
+    "expected_result": "Validation error: Description exceeds 1000 words limit",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T013",
+    "scenario": "Update category to null selection",
+    "title": "Negative - Empty category",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Remove category, Click Update",
+    "test_data": "None",
+    "expected_result": "Validation error: Category is mandatory",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T014",
+    "scenario": "Update stock with negative value",
+    "title": "Negative - Negative stock",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter -1, Click Update",
+    "test_data": "-1",
+    "expected_result": "Validation error: Stock cannot be negative",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T015",
+    "scenario": "Update price to zero",
+    "title": "Update price success - Free product",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter 0 in price, Click Update",
+    "test_data": "0",
+    "expected_result": "Price updated successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T016",
+    "scenario": "Update product name with special characters",
+    "title": "Update product name with symbols",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter name with @, #, $, Click Update",
+    "test_data": "Laptop @ 15-inch #Gaming",
+    "expected_result": "Product name updated successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T017",
+    "scenario": "Change stock to 0 for out of stock",
+    "title": "Update stock to zero",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Set stock to 0, Click Update",
+    "test_data": "0",
+    "expected_result": "Stock updated and status set to Out of Stock",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T018",
+    "scenario": "Verify update behavior during network latency",
+    "title": "Stress test - Save process",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Modify data, Click Update, Disconnect internet momentarily",
+    "test_data": "Update details",
+    "expected_result": "System should show error or retry notification",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T019",
+    "scenario": "Update features with empty set",
+    "title": "Clear all features",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Delete all existing features, Click Update",
+    "test_data": "",
+    "expected_result": "Features cleared successfully",
+    "actual_result": "NOT EXECUTED"
+  },
+  {
+    "test_case_id": "T020",
+    "scenario": "Verify product price update to very large amount",
+    "title": "Update large price",
+    "precondition": "Admin is logged in and product edit page is open",
+    "steps": "Enter a very large numeric value, Click Update",
+    "test_data": "9999999.99",
+    "expected_result": "Price updated successfully",
+    "actual_result": "NOT EXECUTED"
+  }
+]
