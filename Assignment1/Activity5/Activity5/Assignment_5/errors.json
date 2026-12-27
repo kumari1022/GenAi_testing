@@ -1,0 +1,12 @@
+[
+    {
+        "test_id": "TC019",
+        "error_type": "KeyError",
+        "error_message": "Missing required field: 'expected_keyword'"
+    },
+    {
+        "test_id": "TC020",
+        "error_type": "TypeError",
+        "error_message": "Expected keyword and actual response must be strings."
+    }
+]

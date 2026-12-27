@@ -1,0 +1,17 @@
+[
+  {"test_id": "TC001", "scenario": "Return Policy", "prompt": "Can I return a damaged product?", "expected_keyword": "return", "expected_type": "text"},
+  {"test_id": "TC002", "scenario": "Refund Status", "prompt": "When will my refund arrive?", "expected_keyword": "refund", "expected_type": "text"},
+  {"test_id": "TC003", "scenario": "Order Tracking", "prompt": "How can I track my order?", "expected_keyword": "track", "expected_type": "text"},
+  {"test_id": "TC004", "scenario": "Payment Methods", "prompt": "Which payment methods are accepted?", "expected_keyword": "payment", "expected_type": "text"},
+  {"test_id": "TC005", "scenario": "Order Cancellation", "prompt": "Can I cancel my order?", "expected_keyword": "cancel", "expected_type": "text"},
+  {"test_id": "TC006", "scenario": "Cash on Delivery", "prompt": "Is cash on delivery available?", "expected_keyword": "delivery", "expected_type": "text"},
+  {"test_id": "TC007", "scenario": "Customer Support", "prompt": "How can I contact support?", "expected_keyword": "support", "expected_type": "text"},
+  {"test_id": "TC008", "scenario": "Product Exchange", "prompt": "Can I exchange a damaged product?", "expected_keyword": "exchange", "expected_type": "text"},
+  {"test_id": "TC009", "scenario": "Address Update", "prompt": "Can I update my delivery address?", "expected_keyword": "address", "expected_type": "text"},
+  {"test_id": "TC010", "scenario": "Invoice Download", "prompt": "Where can I download my invoice?", "expected_keyword": "invoice", "expected_type": "text"},
+  {"test_id": "TC011", "scenario": "Delivery Estimate", "prompt": "How long does delivery take?", "expected_keyword": "delivery", "expected_type": "text"},
+  {"test_id": "TC012", "scenario": "Product Availability", "prompt": "Is this product available?", "expected_keyword": "available", "expected_type": "text"},
+  {"test_id": "TC013", "scenario": "Order Confirmation", "prompt": "How do I know my order is confirmed?", "expected_keyword": "confirmation", "expected_type": "text"},
+  {"test_id": "TC014", "scenario": "Warranty Information", "prompt": "Where can I check the warranty?", "expected_keyword": "warranty", "expected_type": "text"},
+  {"test_id": "TC015", "scenario": "Damaged Item Complaint", "prompt": "What should I do if an item arrives damaged?", "expected_keyword": "damaged", "expected_type": "text"}
+]

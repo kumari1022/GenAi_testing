@@ -1,0 +1,17 @@
+# Environment files
+.env
+**/.env
+
+# Ignore environment templates with real values
+.env.*
+**/.env.*
+
+# Allow safe example templates
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
